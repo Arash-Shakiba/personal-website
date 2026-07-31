@@ -2,7 +2,7 @@ from django.shortcuts import render
 from django.http import HttpResponse
 
 def home_page_view(request):
-    return HttpResponse("صفحه ی خانه")
+    return HttpResponse("Wellcome, to my personal website")
 
 def about_page_view(request):
     context = {
